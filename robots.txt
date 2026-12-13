@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /civil-square-tumkur-contractor/project-reports/
+
+Sitemap: https://mahantheshnarayanappa48-wq.github.io/civil-square-tumkur-contractor/sitemap.xml

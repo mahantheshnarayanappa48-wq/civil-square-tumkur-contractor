@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><defs>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c0 3.2 3.3 6.5 6.5 6.5l1-1.6-2.2-1-1 .9a4 4 0 0 1-2-2l.9-1-1-2.2L9 8.5z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="plumb" viewBox="0 0 24 24"><path d="M3 6h8v4H3z"/><path d="M11 8h5a3 3 0 0 1 3 3v3"/><path d="M19 17s-2 2-2 3.2a2 2 0 0 0 4 0C21 19 19 17 19 17z"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+<symbol id="roller" viewBox="0 0 24 24"><path d="M5 4h12v5H5z"/><path d="M17 6.5h2.5V12H12v3"/><path d="M10.5 15h3v6h-3z"/></symbol>
+<symbol id="brick" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M3 10h18M3 14h18M9 6v4M15 10v4M9 14v4"/></symbol>
+<symbol id="saw" viewBox="0 0 24 24"><path d="M3 13h13l5-6v9H3z"/><path d="M7 16v2M10.5 16v2M14 16v2M17.5 16v2"/></symbol>
+<symbol id="drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+<symbol id="tiles" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+<symbol id="roof" viewBox="0 0 24 24"><path d="M2 12l10-8 10 8"/><path d="M5 10v10h14V10"/><path d="M9 14l3-2 3 2"/></symbol>
+<symbol id="weld" viewBox="0 0 24 24"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></symbol>
+<symbol id="glass" viewBox="0 0 24 24"><path d="M4 3h16v18H4z"/><path d="M12 3v18M4 12h16M7 6l2 2M15 15l2 2"/></symbol>
+<symbol id="ceiling" viewBox="0 0 24 24"><path d="M3 4h18v5H3z"/><path d="M7 9v4M12 9v6M17 9v4M5 20h14"/></symbol>
+<symbol id="helmet" viewBox="0 0 24 24"><path d="M4 15a8 8 0 0 1 16 0z"/><path d="M2 15h20v3H2zM12 7V4"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v11h14V10"/><path d="M10 21v-6h4v6"/></symbol>
+<symbol id="building" viewBox="0 0 24 24"><path d="M5 21V4h9v17M14 9h5v12M8 8h3M8 12h3M8 16h3M3 21h18"/></symbol>
+<symbol id="factory" viewBox="0 0 24 24"><path d="M3 21V10l6 4v-4l6 4V6h4v15z"/><path d="M7 17h2M12 17h2"/></symbol>
+<symbol id="key" viewBox="0 0 24 24"><circle cx="7.5" cy="14.5" r="3.5"/><path d="M10 12l9-8 2 2-2 2 2 2-3 2-2-2-3 2"/></symbol>
+<symbol id="renov" viewBox="0 0 24 24"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M12 6l6 6"/></symbol>
+<symbol id="wrench" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5 5L3 18l3 3 6.5-6.5a4 4 0 0 0 5-5L15 12l-3-3z"/></symbol>
+<symbol id="hammer" viewBox="0 0 24 24"><path d="M13 5l4-2 4 4-2 4z"/><path d="M15 9L4 20l-1-1 11-11"/></symbol>
+<symbol id="phases" viewBox="0 0 24 24"><path d="M4 18h6v-4h5v-4h5V6"/><path d="M4 21h16"/></symbol>
+<symbol id="calc" viewBox="0 0 24 24"><path d="M5 3h14v18H5z"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11h.01M16 15h.01"/></symbol>
+<symbol id="faq" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.5M12 17h.01"/></symbol>
+</defs></svg>
