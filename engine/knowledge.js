@@ -1,0 +1,4 @@
+// Developer-suggested relations, not measured demand. Edit to match real site experience.
+module.exports={
+problems:[["water entry",/leak|seep|damp|drip|sorut|ಸೋರ/i,["Where is the water coming from?","What should be inspected before repair?"]],["cracks",/crack/i,["Is the crack structural or surface?","When should an engineer inspect it?"]],["cost uncertainty",/cost|price|rate|estimate|budget|eshtu|yestu/i,["What changes the cost?","What must an estimate include and exclude?"]],["finding workers",/labour|worker|mason|need|beku|contractor/i,["How is the work scoped and supervised?","How are payments agreed?"]]],
+stages:[["planning",/cost|plan|estimate|boq|approval|design|survey/i],["structure",/foundation|footing|slab|rcc|column|brick|construction|ಕಟ್ಟ/i],["finishing",/paint|tile|floor|ceiling|granite|plaster/i],["upkeep",/leak|seep|crack|repair|renovat|damp|drip/i]]};

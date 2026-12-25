@@ -1,0 +1,65 @@
+[
+ {
+  "service": "compound",
+  "slug": "compound-wall-construction-tumakuru",
+  "approved": false,
+  "title": "Compound wall construction in Tumakuru",
+  "description": "Compound wall and gate pillar work in Tumakuru by Civil Square. Share your site length and wall height for a site-specific discussion.",
+  "sections": [
+   [
+    "What we need to know",
+    "Boundary length, wall height, block or brick preference, gate position, soil condition and access to the site."
+   ],
+   [
+    "What changes the cost",
+    "Length, height, foundation depth, material, plastering, painting and gate work. A figure is given only after these are known."
+   ],
+   [
+    "Before work starts",
+    "Confirm your boundary with survey records and check any local approval that applies."
+   ]
+  ]
+ },
+ {
+  "service": "waterproof",
+  "slug": "waterproofing-tumakuru",
+  "approved": false,
+  "title": "Waterproofing work in Tumakuru",
+  "description": "Waterproofing work in Tumakuru by Civil Square. Share your requirement and site location to discuss the work.",
+  "sections": [
+   [
+    "What to tell us",
+    "Where water appears, when it happens, the age of the building, earlier repairs tried and photographs of the damp area, terrace surface and drain outlets."
+   ],
+   [
+    "What affects the cost",
+    "The area involved, the source of the leak, surface preparation, the material system chosen and any plaster or tile work needed afterwards."
+   ],
+   [
+    "Before work starts",
+    "The source should be inspected first, because a damp wall may come from a pipe, a terrace, a bathroom or an outside crack."
+   ]
+  ]
+ },
+ {
+  "service": "painting",
+  "slug": "house-painting-tumakuru",
+  "approved": false,
+  "title": "House painting in Tumakuru",
+  "description": "House painting in Tumakuru by Civil Square. Share your requirement and site location to discuss the work.",
+  "sections": [
+   [
+    "What to tell us",
+    "Interior or exterior, approximate wall area, current surface condition, damp or peeling patches, preferred finish and whether the rooms are occupied."
+   ],
+   [
+    "What affects the cost",
+    "Wall area, surface repair, putty and primer, number of coats, paint grade, working height and moving or covering furniture."
+   ],
+   [
+    "Before work starts",
+    "Fix damp and cracks before painting, and agree the paint brand, number of coats and areas included in writing."
+   ]
+  ]
+ }
+]

@@ -1,18 +1,26 @@
-# Civil Square website – TEMPORARY GitHub-address version
+# CSX v0.2
+Node 18+, no packages.
+- Test: `node tests/test.js` (must pass), `node tests/eval.js` (accuracy report)
+- Build: `node build.js` writes `public/`
+- Approve pages: `node admin/server.js`, open http://127.0.0.1:4321
+- Search Console: `node scripts/search-console.js Queries.csv`
+- Business data and verified services: `config.json`
 
-This version is built to work at **https://mahantheshnarayanappa48-wq.github.io/civil-square-tumkur-contractor/** until `civilsquare.co.in` is connected. All canonical tags, the sitemap, social tags and structured data use that address. There is **no CNAME file** on purpose.
+## GitHub
+Create an empty private repository, then in this folder: `git init && git add . && git commit -m "CSX v0.2" && git branch -M main && git remote add origin <repo URL> && git push -u origin main`.
+Do not copy public/ over the live website: its home page, sitemap and robots.txt would replace yours. Merge the approved service folders, /search/, /engine/ and sitemap entries.
 
-## Upload (replace the current files)
-1. Unzip. Open the `civil-square-website` folder and select **everything inside it**.
-2. In your GitHub repository `civil-square-tumkur-contractor` choose *Add file → Upload files*, drag the contents in (same names replace the old ones) and Commit.
-3. If a file named `CNAME` still exists in the repository, open it and **delete it** (Settings → Pages → Custom domain should be empty). Do not rename the repository.
-4. Wait 1–2 minutes, then open the site and refresh.
+## Before going live
+Check phone, domain, services and locations in config.json, then set "verified": true. Until then builds are noindex with an empty sitemap. Compound, RCC, foundation, bathroom, kitchen and others are pending: add only those you offer.
 
-## Search Console and Google Business Profile
-* Search Console → Add property → **URL prefix** → `https://mahantheshnarayanappa48-wq.github.io/civil-square-tumkur-contractor/` → verify (the tag is already on every page) → Sitemaps → submit `sitemap.xml`.
-* Use the same address as the website link in Google Business Profile.
+## Changes in v0.3
+Kannada stems; non-construction categories; typo correction tightened; roofing and aluminium added; verification switch; stronger publish gates; admin headers and origin check; real CSV parser; CI fails on any evaluation miss.
 
-## When the domain is ready (next month)
-Ask me for the final version (it uses `civilsquare.co.in` and includes `CNAME`). Then: add the DNS records, add the custom domain in Settings → Pages, tick Enforce HTTPS, add the new domain in Search Console and submit its sitemap.
+## Rules, embeddings or LLM (judgement, not measured)
+Keep rules first: free, instant, private, predictable, but weak on new phrasing. A local multilingual embedding model is the next trial (no per-query fee, needs a server, Kannada-English quality unknown). An LLM fallback for unmatched queries only is likely best at unseen phrasing but adds cost, delay and sends text to a third party. Decide after labelling a few hundred real enquiries. Neither is connected.
 
-`project-reports/` contains the keyword audit; delete it if you do not want it public.
+## Limits
+Test queries were written by the developer of the engine. No Search Console API, Business Profile, database or ranking data. Mobile layout and GitHub Actions not run.
+
+## Intelligence dashboard (v0.4)
+Put queries.csv (Search Console Queries export), enquiries.csv, observed.csv and competitors.csv (headers in templates/) in data/, run `node scripts/intel.js`, open reports/dashboard.html. All are optional. data/ and reports/ are gitignored: keep names and numbers out of the files anyway.

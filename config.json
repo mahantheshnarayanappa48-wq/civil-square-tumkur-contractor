@@ -1,0 +1,37 @@
+{
+ "verified": false,
+ "business": {
+  "name": "Civil Square",
+  "phone": "+91 9886383948",
+  "site": "https://civilsquare.co.in"
+ },
+ "verifiedServices": [
+  "house",
+  "commercial",
+  "renovation",
+  "painting",
+  "masonry",
+  "waterproof",
+  "flooring",
+  "plumbing",
+  "electrical",
+  "carpentry",
+  "fabrication",
+  "ceiling",
+  "roofing",
+  "aluminium"
+ ],
+ "verifiedLocations": [
+  "Tumakuru",
+  "Gubbi",
+  "Kunigal",
+  "Tiptur",
+  "Turuvekere",
+  "Sira",
+  "Madhugiri",
+  "Koratagere",
+  "Nelamangala",
+  "Dabaspet",
+  "Vasanthanarasapura"
+ ]
+}

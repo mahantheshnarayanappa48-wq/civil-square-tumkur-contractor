@@ -1,0 +1,31 @@
+(function(g){const D={
+// id:[title, phrases (pipe separated)]
+services:{
+roofing:["Roofing repair","roofing|roof sheet|roof repair"],
+aluminium:["Aluminium and glass work","aluminium|aluminum|glass work|glazing"],
+house:["House construction","house construction|home construction|build my house|build a house|house builder|construct a home|construct home|residential construction|independent house|duplex|turnkey|mane kattuva|mane katta|mane kattabeku|ಮನೆ ನಿರ್ಮಾಣ|ಮನೆ ಕಟ್ಟ|extend one more floor"],
+compound:["Compound wall construction","compound|compound wall|boundary wall|gate pillar|ಕಾಂಪೌಂಡ್"],
+rcc:["RCC and slab work","rcc|slab|column|beam|centring"],
+foundation:["Foundation work","foundation|footing|excavation|plinth"],
+masonry:["Masonry and plastering","plaster|plastering|brickwork|blockwork|mason|gare kelsa|ಗಾರೆ"],
+painting:["Painting","painting|painter|paint|ಪೇಂಟಿಂಗ್|ಪೇಂಟ್|ಬಣ್ಣ|banna"],
+waterproof:["Waterproofing","waterproofing|water proofing|leakage|leak|leaking|seepage|damp|sorike|ಸೋರ|sorutide"],
+bathroom:["Bathroom work","bathroom|toilet|washroom"],
+kitchen:["Kitchen work","kitchen"],
+renovation:["Renovation and repairs","renovation|renovate|remodel|house repair|wall crack|cracked wall|cracked walls|old house"],
+flooring:["Flooring and tiles","flooring|tile|tiles|granite|marble|ಟೈಲ್ಸ್"],
+plumbing:["Plumbing","plumber|plumbing|ನಲ್ಲಿ ರಿಪೇರಿ|ಪ್ಲಂಬ|drain pipe"],
+electrical:["Electrical work","electrician|electrical|wiring|ಎಲೆಕ್ಟ್ರಿಷಿಯನ್|wireman"],
+carpentry:["Carpentry","carpenter|carpentry|doors and windows|ಬಡಗಿ"],
+fabrication:["Fabrication and welding","welding|welder|fabrication|grill"],
+ceiling:["False ceiling","false ceiling"],
+commercial:["Commercial and industrial civil work","commercial|industrial|warehouse|factory|office renovation|godown"],
+estimate:["Estimation and BOQ","boq|estimation|estimate"],
+demolition:["Demolition","demolition|demolish"],
+levelling:["Site levelling","site levelling|site leveling|levelling"],
+borewell:["Borewell-related civil work","borewell"],
+sump:["Sump and water tank","sump|water tank"]},
+locations:{Tumakuru:"ತುಮಕೂರ|tumkur|tumakuru|tumkuru|ತುಮಕೂರು",Gubbi:"gubbi|ಗುಬ್ಬಿ",Tiptur:"tiptur|tipatur",Kunigal:"kunigal",Koratagere:"koratagere",Madhugiri:"madhugiri",Pavagada:"pavagada",Sira:"sira",Chikkanayakanahalli:"chikkanayakanahalli|cn halli",Turuvekere:"turuvekere",Dabaspet:"dabaspet|dobbaspet",Vasanthanarasapura:"vasanthanarasapura|vasantha narasapura",Nelamangala:"nelamangala"},
+outside:["bangalore","bengaluru","mysore","mysuru","hassan"],
+intents:[["cost","cost|price|rate|how much|estimate|estimation|boq|per sq|yestu|eshtu"],["repair","repair|leak|leakage|crack|seepage|urgent|emergency"],["compare","best|top|vs|compare"],["hire","contractor|contractors|company|builder|builders|labour|need|looking|near me|services|beku"]]};
+g.CSX_DATA=D;if(typeof module!=="undefined")module.exports=D})(globalThis);
