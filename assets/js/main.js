@@ -31,3 +31,12 @@ function run(){var t=norm(q.value).trim();res.textContent='';if(t.length<2)retur
  out.forEach(function(e){var a=d.createElement('a');a.href=e[2];a.textContent=e[0]+(e[1]?'  ·  '+e[1]:'');res.appendChild(a)});}
 if(q&&res){q.addEventListener('input',function(){load(run)});q.addEventListener('focus',function(){load(run)});}
 })();
+
+// Analytics stays off until GA_ID holds a GA4 Measurement ID (public value, not a secret).
+(function(){var GA_ID='';if(!GA_ID)return;
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);
+gtag('js',new Date());gtag('config',GA_ID);
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+var n=h.indexOf('tel:')===0?'phone_click':h.indexOf('https://wa.me/')===0?'whatsapp_click':h.indexOf('mailto:')===0?'email_click':'';if(n)gtag('event',n,{page_path:location.pathname})});
+var f=document.getElementById('enq');if(f)f.addEventListener('submit',function(){gtag('event','enquiry_whatsapp_open')});})();
